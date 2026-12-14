@@ -1,0 +1,28 @@
+# Compiled Java files
+*.class
+*.jar
+out/
+bin/
+target/
+build/
+
+# Program output (contains your personal mood entries)
+Moods.txt
+
+# IDE files
+.idea/
+*.iml
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
